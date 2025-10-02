@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prayer Times</title>
+    <link rel="stylesheet" href="salat.css">
+    <style>
+        /* CSS provided in the next section */
+    </style>
+</head>
+
+<body>
+
+    <div class="prayer-times-container">
+        <h1>Prayer Times</h1>
+
+        <div class="prayer-row" data-prayer-name="Fajr" data-prayer-time="05:00 AM">
+            <span class="prayer-name">Fajr</span>
+            <span class="prayer-time">05:00 AM</span>
+            <span class="countdown" id="countdown-Fajr"></span>
+        </div>
+
+        <div class="prayer-row highlight" data-prayer-name="Dhuhr" data-prayer-time="01:00 PM">
+            <span class="prayer-name">Dhuhr</span>
+            <span class="prayer-time">01:00 PM</span>
+            <span class="countdown" id="countdown-Dhuhr"></span>
+        </div>
+
+        <div class="prayer-row" data-prayer-name="Asr" data-prayer-time="03:45 PM">
+            <span class="prayer-name">Asar</span>
+            <span class="prayer-time">03:45 PM</span>
+            <span class="countdown" id="countdown-Asr"></span>
+        </div>
+
+        <div class="prayer-row" data-prayer-name="Maghrib" data-prayer-time="06:00 PM">
+            <span class="prayer-name">Maghrib</span>
+            <span class="prayer-time">06:00 PM</span>
+            <span class="countdown" id="countdown-Maghrib"></span>
+        </div>
+
+        <div class="prayer-row" data-prayer-name="Isha" data-prayer-time="07:45 PM">
+            <span class="prayer-name">Isha</span>
+            <span class="prayer-time">07:45 PM</span>
+            <span class="countdown" id="countdown-Isha"></span>
+        </div>
+
+        <button id="next-prayer-button" class="next-prayer-button">
+            Next prayer: 
+        </button>
+    </div>
+
+    <script src="salat.js"></script>
+</body>
+
+</html>
